@@ -6,12 +6,11 @@ public:
         unordered_map<int,int>m;
         for(int i =0;i<n;i++){
             m[nums[i]]++;
-        }
-        for(auto it:m){
-            if(it.second>n/3){
-                res.push_back(it.first);
+            if(m[nums[i]]==(n/3)+1){
+                res.push_back(nums[i]);
             }
         }
+        
         return res;
     }
 };

@@ -5,12 +5,10 @@ public:
         if(n%2!=0){
             return false;
         }
-        unordered_map<int,int>m;
-        for(int i =0;i<n;i++){
-            m[nums[i]]++;
-        }
-        for(auto it:m){
-            if(it.second>2){
+        int vec[101];
+        for(int i=0;i<n;i++){
+            vec[nums[i]]++;
+            if(vec[nums[i]]>2){
                 return false;
             }
         }
